@@ -12,7 +12,11 @@ export function Navigation() {
   const [scrolled, setScrolled] = useState(false);
   const [open, setOpen] = useState(false);
   const solid =
-    scrolled || open || pathname === "/privacy-policy" || pathname === "/about";
+    scrolled ||
+    open ||
+    ["/privacy-policy", "/terms-and-conditions", "/about"].includes(
+      pathname.replace(/\/$/, ""),
+    );
   const toggleRef = useRef<HTMLButtonElement>(null);
   const menuRef = useRef<HTMLDivElement>(null);
 

@@ -111,7 +111,7 @@ export function ContactForm() {
       <p className="form-privacy">
         We use these details to respond to your inquiry. Please do not include
         sensitive documents or restricted information. See our{" "}
-        <Link href="/privacy-policy">privacy information</Link>.
+        <Link href="/privacy-policy">Privacy Policy</Link>.
       </p>
       <button type="button" className="button button--gold form-submit" disabled>
         <span>Inquiry form unavailable</span>

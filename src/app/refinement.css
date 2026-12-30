@@ -659,11 +659,6 @@
   color: #a9bdb3;
 }
 
-.privacy-draft {
-  color: var(--forest);
-  border-color: var(--forest);
-}
-
 @media (max-width: 1000px) {
   .site-header {
     height: 76px;

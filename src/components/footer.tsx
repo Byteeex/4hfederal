@@ -34,7 +34,10 @@ export function Footer() {
       <div className="shell footer-bottom">
         <span>© {new Date().getFullYear()} 4H Morocco</span>
         <span>Government Contracting Engine</span>
-        <Link href="/privacy-policy">Privacy information</Link>
+        <nav className="legal-links" aria-label="Legal">
+          <Link href="/privacy-policy">Privacy Policy</Link>
+          <Link href="/terms-and-conditions">Terms &amp; Conditions</Link>
+        </nav>
       </div>
     </footer>
   );

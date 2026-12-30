@@ -285,16 +285,7 @@
 .privacy-page .eyebrow--gold {
   color: var(--forest);
 }
-.privacy-draft {
-  display: inline-block;
-  border: 1px solid var(--forest);
-  padding: 12px 14px;
-  color: var(--forest);
-  font-family: var(--font-mono), monospace;
-  font-size: 10px;
-  line-height: 1.5;
-  max-width: 290px;
-}
+
 .privacy-content {
   border-top: 1px solid var(--line);
   padding-top: 25px;
@@ -305,11 +296,31 @@
   letter-spacing: -0.04em;
   margin: 32px 0 10px;
 }
-.privacy-content p {
+.privacy-content > :first-child {
+  margin-top: 0;
+}
+.privacy-content p,
+.privacy-content ul {
   font-size: 14px;
   line-height: 1.8;
   color: var(--steel);
   margin: 0;
+}
+.privacy-content p + p {
+  margin-top: 12px;
+}
+.privacy-content ul {
+  margin-top: 6px;
+  padding-inline-start: 22px;
+}
+.legal-links {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px 20px;
+}
+.privacy-content .legal-links {
+  margin-top: 32px;
+  font-size: 14px;
 }
 .privacy-content a {
   text-decoration: underline;
